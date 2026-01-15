@@ -1,0 +1,62 @@
+body{
+    background-color: beige;
+}
+.todo-cont{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+    position: sticky;
+    top: 0px;
+}
+.heading{
+    background-color: rgb(114, 128, 104);
+    width: 100%;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+}
+.input{
+    width: 50ch;
+    padding: 10px;
+    font-size: large;
+    border-radius: 10px;
+    margin: 3vh;
+}
+.notes-cont{
+    display: flex;
+    width: 80vw;
+    justify-content: space-between;
+    align-items:center;
+    background-color: rgb(247, 225, 202);
+    padding: 2vh;
+    margin: 3vh;
+    border: 2px solid black;
+    border-radius: 7px;
+
+}
+.UndoneTxt,.DoneTxt{
+    font-size: large;
+    max-width:50vw;
+}
+.UndoneTxt{
+    color: rgb(113, 69, 69);
+}
+.DoneTxt{
+    color:rgb(2, 119, 24);
+}
+.Undone,.Done,.remove{
+    width: 10ch;
+    padding: 0.5vw;
+    margin: 1vw;
+    font-size: 200;
+    border: 2px solid rgb(247, 225, 202);
+    background-color: rgb(190, 190, 190);
+    border-radius: 6px;
+}
+.Undone:hover,.Done:hover,.remove:hover{
+    transform: scale(1.2);
+    border: 2px solid rgb(0, 0, 0);
+    background-color: black;
+    color: white;
+}
